@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CleanCodeWay/CleanCodeWay.Sample/CleanCodeWay.Sample.csproj" />
+  <Project Path="CleanCodeWay/CleanCodeWay.Tests/CleanCodeWay.Tests.csproj" />
+  <Project Path="CleanCodeWay/CleanCodeWay/CleanCodeWay.csproj" />
+</Solution>
